@@ -88,7 +88,7 @@ function handleLine(line) {
     document.getElementById("alert").style.display = "block";
     return;
   }
-  var m = line.match(/C1\s+([\d.]+)\s+C2\s+([\d.]+)\s+C3\s+([\d.]+)/);
+  var m = line.match(/C1\s+(-?[\d.]+)\s+C2\s+(-?[\d.]+)\s+C3\s+(-?[\d.]+)/);
   if (m) {
     document.getElementById("alert").style.display = "none";
     update([parseFloat(m[1]), parseFloat(m[2]), parseFloat(m[3])]);
